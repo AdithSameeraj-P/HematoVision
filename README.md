@@ -31,7 +31,7 @@
 
 #### 1. Clone this repository:
 
-git clone https://github.com/Aditi07B/Hematovision/tree/main
+git clone https://github.com/AdithSameeraj-P/Hematovision/tree/main
 cd Hematovision
 #### 2️. Create and activate a virtual environment
 
